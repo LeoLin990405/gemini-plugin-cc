@@ -1,0 +1,21 @@
+{
+  "name": "gemini-cc",
+  "owner": {
+    "name": "LeoLin990405"
+  },
+  "metadata": {
+    "description": "Use Gemini from Claude Code for long-context analysis, research, and cross-model review.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gemini",
+      "description": "Delegate long-context analysis and research tasks to Gemini from Claude Code.",
+      "version": "1.0.0",
+      "author": {
+        "name": "LeoLin990405"
+      },
+      "source": "./plugins/gemini"
+    }
+  ]
+}
